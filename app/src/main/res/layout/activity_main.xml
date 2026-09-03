@@ -1,46 +1,46 @@
 <?xml version="1.0" encoding="utf-8"?>
-< android
-    :orientation="vertical"
-    xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:layout_margin="20dp"
-    tools:context=".MainActivity">
+    android:orientation="vertical">
+
 
     <com.google.android.material.textfield.TextInputLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        app:startIconDrawable="baseline_email"
-        app:endIconMode="password_toggle"
         android:hint="email"
+        app:endIconMode="password_toggle"
+        app:startIconDrawable="baseline_email">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+    </com.google.android.material.textfield.TextInputLayout>
 
     <com.google.android.material.textfield.TextInputLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        app:startIconDrawable="baseline_email"
-        app:endIconMode="password_toggle"
         android:hint="Senha"
+        app:endIconMode="password_toggle"
+        app:startIconDrawable="baseline_email"
 
-    <com.google.android.material.textfield.TextInputEditText
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content" />
+        >
 
 
     </com.google.android.material.textfield.TextInputLayout>
 
-    <com.google.android.material.button.MaterialButton
-            style="@style/Wiget.MaterialComponents.Button"
-            android:layout_width="match_parent"
-            android:layout_height="wrap-content"
-            android:text="Acessar" />
-
-    <com.google.android.material.button.MaterialButton
-        style="@style/Wiget.MaterialComponents.Button"
+    <Button
+        style="@style/Widget.MaterialComponents.Button"
         android:layout_width="match_parent"
-        android:layout_height="wrap-content"
-        android:text="Cadastrar" />
+        android:layout_height="wrap_content"
+        android:text="Acessar" />
 
-    </LinearLayout>
+    <Button
+        style="@style/Widget.MaterialComponents.Button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cadastrar" />
+</LinearLayout>
