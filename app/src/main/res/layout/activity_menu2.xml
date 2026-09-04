@@ -3,84 +3,146 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
-    android:layout_height="match_parent"
     android:layout_width="match_parent"
-    tools:context=".MenuActivity2">
-    <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-        xmlns:app="http://schemas.android.com/apk/res-auto"
-        xmlns:tools="http://schemas.android.com/tools"
-        android:id="@+id/main"
+    android:layout_height="match_parent"
+    tools:context=".MenuActivity2"
+    android:layout_margin="0dp"
+    android:background="#B66863FF"
+    >
+
+
+    <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:layout_margin="20dp"
+        android:layout_margint="20dp"
         android:orientation="vertical"
-        tools:context=".MainActivity">
+        tools:context=".MenuActivity2">
 
-        <ImageView
-            android:layout_width="150dp"
-            android:layout_height="150dp"
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:hint="Welcome Back"
+        android:textColorHint="#FFFFFF"
+        android:textSize="28sp"
+        android:textStyle="bold" />
 
+    <TextView
+        android:textAlignment="center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:hint="Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna"
+        android:textColorHint="#CCFFFFFF"
+        android:textSize="13sp" />
+
+
+
+    <!-- Logo central -->
+
+        <FrameLayout
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_marginTop="15dp"
             android:layout_gravity="center_horizontal"
-            android:layout_margin="30dp"
-            android:scaleType="centerCrop"
-            android:src="@drawable/baseline_logo_dev "
+            android:background="@drawable/outline_arrow_shape_up_stack">
 
 
-
-            />
-
-        <com.google.android.material.textfield.TextInputLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:hint="Digite seu E-mail"
-
-            app:endIconMode="clear_text"
-            app:startIconDrawable="@drawable/baseline_email">
-
-
-            <com.google.android.material.textfield.TextInputEditText
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:inputType="textEmailAddress"
-                android:maxLength="50" />
-        </com.google.android.material.textfield.TextInputLayout>
-
-        <com.google.android.material.textfield.TextInputLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:hint="Digite sua senha"
-            app:endIconMode="password_toggle"
-            app:startIconDrawable="@drawable/baseline_lock">
-
-
-            <com.google.android.material.textfield.TextInputEditText
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:inputType="textPassword"
-                android:maxLength="15" />
-
-
-        </com.google.android.material.textfield.TextInputLayout>
-
+        </FrameLayout>
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Esqueceu sua senha? Clique aqui!!!"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="16dp"
+            android:hint="COMPANY NAME"
+            android:textColorHint="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold" />
 
-            />
+        <TextView
+            android:layout_marginTop="15dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:letterSpacing="0.2"
+        android:hint="SLOGAN HERE"
+        android:textColorHint="#99FFFFFF"
+        android:textSize="11sp" />
 
-        <com.google.android.material.button.MaterialButton
-            style="@style/Widget.MaterialComponents.Button"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Acessar" />
 
-        <com.google.android.material.button.MaterialButton
-            style="@style/Widget.MaterialComponents.Button"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="Cadastrar" />
+
+    <!-- Botão Sign in -->
+    <Button
+
+        android:id="@+id/btnSignIn"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="80dp"
+        android:background="@drawable/bg_button_orange"
+        android:hint="Sign in"
+        android:textAllCaps="false"
+        android:textColorHint="#FFFFFF"
+        android:textStyle="bold"
+        android:layout_gravity="cen"
+        />
+
+
+
+    <!-- Botão Sign up -->
+    <Button
+        android:id="@+id/btnSignUp"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="14dp"
+        android:background="@drawable/bg_edittext"
+        android:hint="Sign up"
+        android:textAllCaps="false"
+        android:textColorHint="#FFFFFF"
+        android:textStyle="bold"
+       />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="24dp"
+        android:hint="Sign in with Social Media"
+        android:textColor="#CCFFFFFF"
+        android:textSize="12sp" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="12dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginHorizontal="6dp"
+            android:background="@drawable/bg_circle_outline"
+            android:gravity="center"
+            android:hint="f"
+            android:textColor="#FFFFFF" />
+
+        <TextView
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginHorizontal="6dp"
+            android:background="@drawable/bg_circle_outline"
+            android:gravity="center"
+            android:hint="t"
+            android:textColor="#FFFFFF" />
+
+        <TextView
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginHorizontal="6dp"
+            android:background="@drawable/bg_circle_outline"
+            android:gravity="center"
+            android:hint="in"
+            android:textColor="#FFFFFF" />
 
     </LinearLayout>
-</androidx.constraintlayout.widget.ConstraintLayout>
